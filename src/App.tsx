@@ -31,7 +31,7 @@ interface PokemonListItem { name: string; url: string }
 export default function App() {
   const [query, setQuery] = useState('')
   const [pokemon, setPokemon] = useState<Pokemon | null>(null)
-  const [species, setSpecies] = useState<PokemonSpecies | null>(null)
+  const [, setSpecies] = useState<PokemonSpecies | null>(null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
   const [allPokemon, setAllPokemon] = useState<PokemonListItem[]>([])
